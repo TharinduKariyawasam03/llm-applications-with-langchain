@@ -1,0 +1,24 @@
+[project]
+name = "2-first-llm-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "IT24103582", email = "IT24103582@my.sliit.lk" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+2-first-llm-app = "_2_first_llm_app:main"
+
+[tool.uv.build-backend]
+module-name = "_2_first_llm_app"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
