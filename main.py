@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 # Load the API key from the .env file into the environment
 load_dotenv()
-
+ 
 
 # Import init_chat_model to initialize an LLM using LangChain
 from langchain.chat_models import init_chat_model
